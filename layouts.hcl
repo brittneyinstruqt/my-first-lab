@@ -1,11 +1,11 @@
 resource "layout" "single_panel" {
-  column "instructions" {}
+  column {}
 }
 
 resource "layout" "two_panels" {
-  column "left" {}
+  column {}
 
-  column "right" {
+  column {
     width = 33
   }
 }

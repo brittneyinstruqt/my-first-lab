@@ -12,7 +12,7 @@ resource "page" "quiz" {
 
 resource "page" "task" {
   file = "instructions/task.md"
-  
+
   activities = {
     "edit_html" = resource.task.helloworld
   }
